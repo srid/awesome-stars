@@ -129,6 +129,7 @@
 - [kubernetes](#kubernetes)
 - [language](#language)
 - [laravel](#laravel)
+- [large-language-models](#large-language-models)
 - [latex](#latex)
 - [learn-to-code](#learn-to-code)
 - [learning](#learning)
@@ -280,7 +281,7 @@
 
 ## agents 
 
-- [DecapodLabs/decapod](https://github.com/DecapodLabs/decapod) - decapodlabs.ai - Metacognition for AI agents. A repo-native governance kernel for bounded, convergent, proof-backed work.
+- [DecapodLabs/decapod](https://github.com/DecapodLabs/decapod) - decapodlabs.ai - Metacognition for AI agents. A repo-native agent-agnostic governance kernel for bounded, convergent, proof-backed work.
 - [collabs-inc/collab-public](https://github.com/collabs-inc/collab-public) - Collaborator is a place to create with agents.
 - [modem-dev/hunk](https://github.com/modem-dev/hunk) - Review-first terminal diff viewer for agentic coders
 - [github/awesome-copilot](https://github.com/github/awesome-copilot) - Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
@@ -294,7 +295,7 @@
 - [cocoindex-io/cocoindex](https://github.com/cocoindex-io/cocoindex) - Incremental engine for long horizon agents 🌟 Star if you like it!
 - [alash3al/stash](https://github.com/alash3al/stash) - Stash — persistent memory layer for AI agents. Episodes, facts, and working context stored in Postgres. MCP server included. Self-hosted, single binary, no cloud required.
 - [git-ai-project/git-ai](https://github.com/git-ai-project/git-ai) - A Git extension for tracking the AI-generated code in your repos
-- [DecapodLabs/decapod](https://github.com/DecapodLabs/decapod) - decapodlabs.ai - Metacognition for AI agents. A repo-native governance kernel for bounded, convergent, proof-backed work.
+- [DecapodLabs/decapod](https://github.com/DecapodLabs/decapod) - decapodlabs.ai - Metacognition for AI agents. A repo-native agent-agnostic governance kernel for bounded, convergent, proof-backed work.
 - [collabs-inc/collab-public](https://github.com/collabs-inc/collab-public) - Collaborator is a place to create with agents.
 - [srid/agency](https://github.com/srid/agency) - My near-autonomous workflow for coding agents
 - [uditgoenka/autoresearch](https://github.com/uditgoenka/autoresearch) - Claude Autoresearch Skill — Autonomous goal-directed iteration for Claude Code. Inspired by Karpathy's autoresearch. Modify → Verify → Keep/Discard → Repeat forever.
@@ -318,7 +319,7 @@
 - [juspay/xyne-spaces](https://github.com/juspay/xyne-spaces) - The AI Org-OS — a collaborative platform for humans and agents. Explore: https://spaces.xyne.ai
 - [cocoindex-io/cocoindex](https://github.com/cocoindex-io/cocoindex) - Incremental engine for long horizon agents 🌟 Star if you like it!
 - [alash3al/stash](https://github.com/alash3al/stash) - Stash — persistent memory layer for AI agents. Episodes, facts, and working context stored in Postgres. MCP server included. Self-hosted, single binary, no cloud required.
-- [DecapodLabs/decapod](https://github.com/DecapodLabs/decapod) - decapodlabs.ai - Metacognition for AI agents. A repo-native governance kernel for bounded, convergent, proof-backed work.
+- [DecapodLabs/decapod](https://github.com/DecapodLabs/decapod) - decapodlabs.ai - Metacognition for AI agents. A repo-native agent-agnostic governance kernel for bounded, convergent, proof-backed work.
 - [avivsinai/bitbucket-cli](https://github.com/avivsinai/bitbucket-cli) - Bitbucket CLI with gh-like ergonomics
 - [microsoft/apm](https://github.com/microsoft/apm) - Agent Package Manager
 - [bpauli/gccli](https://github.com/bpauli/gccli) - A command-line interface for Garmin Connect - activities, health, workouts, devices, and more - with JSON output, secure credential storage, and a bundled agent skill for AI assistants like Claude Cod
@@ -1692,6 +1693,12 @@
 - [coollabsio/coolify](https://github.com/coollabsio/coolify) - An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
 - [BookStackApp/BookStack](https://github.com/BookStackApp/BookStack) - NOW MANAGED ON CODEBERG
 
+## large-language-models 
+
+- [MiniMax-AI/MiniMax-M2](https://github.com/MiniMax-AI/MiniMax-M2) - MiniMax-M2, a model built for Max coding & agentic workflows.
+- [sapientinc/HRM](https://github.com/sapientinc/HRM) - Hierarchical Reasoning Model Official Release
+- [zurawiki/gptcommit](https://github.com/zurawiki/gptcommit) - A git prepare-commit-msg hook for authoring commit messages with LLMs.
+
 ## latex 
 
 - [tw93/MiaoYan](https://github.com/tw93/MiaoYan) - ⛷ A light, native Markdown notebook for Mac, iPhone and iPad.
@@ -1912,7 +1919,7 @@
 - [zvec-ai/zvec-grep](https://github.com/zvec-ai/zvec-grep) - Local-first search across your workspace, built for humans and AI agents.
 - [cameronapak/dotflowy](https://github.com/cameronapak/dotflowy) - Dotflowy is an outliner that moves as fast as you think, the open-source Workflowy alternative.
 - [natsukium/mcp-servers-nix](https://github.com/natsukium/mcp-servers-nix) - A Nix-based configuration framework for Model Control Protocol (MCP) servers with ready-to-use packages.
-- [DecapodLabs/decapod](https://github.com/DecapodLabs/decapod) - decapodlabs.ai - Metacognition for AI agents. A repo-native governance kernel for bounded, convergent, proof-backed work.
+- [DecapodLabs/decapod](https://github.com/DecapodLabs/decapod) - decapodlabs.ai - Metacognition for AI agents. A repo-native agent-agnostic governance kernel for bounded, convergent, proof-backed work.
 - [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Chrome DevTools for coding agents
 - [FootprintAI/Containarium](https://github.com/FootprintAI/Containarium) - Open-source agent runtime — SSH-native isolation, eBPF egress policy, Kubernetes + LXC backends, GPU passthrough, MCP-native CLI
 - [utensils/mcp-nixos](https://github.com/utensils/mcp-nixos) - MCP-NixOS - Model Context Protocol Server for NixOS resources
@@ -3450,7 +3457,7 @@
 
 - [uditgoenka/autoresearch](https://github.com/uditgoenka/autoresearch) - Claude Autoresearch Skill — Autonomous goal-directed iteration for Claude Code. Inspired by Karpathy's autoresearch. Modify → Verify → Keep/Discard → Repeat forever.
 - [wavetermdev/waveterm](https://github.com/wavetermdev/waveterm) - An open-source, AI-integrated, cross-platform terminal for seamless workflows
-- [joshmedeski/sesh](https://github.com/joshmedeski/sesh) - Smart tmux session manager
+- [joshmedeski/sesh](https://github.com/joshmedeski/sesh) - Smart multiplexer session manager
 - [EthicsCodes/hackers-ethic](https://github.com/EthicsCodes/hackers-ethic) - First, hinder no thought.
 - [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) - Virtual whiteboard for sketching hand-drawn like diagrams
 - [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI 
@@ -3628,7 +3635,7 @@
 - [celler-cache/celler](https://github.com/celler-cache/celler) - Multi-tenant Nix Binary Cache
 - [cocoindex-io/cocoindex](https://github.com/cocoindex-io/cocoindex) - Incremental engine for long horizon agents 🌟 Star if you like it!
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) - The headless browser for AI agents and web scraping
-- [DecapodLabs/decapod](https://github.com/DecapodLabs/decapod) - decapodlabs.ai - Metacognition for AI agents. A repo-native governance kernel for bounded, convergent, proof-backed work.
+- [DecapodLabs/decapod](https://github.com/DecapodLabs/decapod) - decapodlabs.ai - Metacognition for AI agents. A repo-native agent-agnostic governance kernel for bounded, convergent, proof-backed work.
 - [mfontanini/presenterm](https://github.com/mfontanini/presenterm) - A markdown terminal slideshow tool
 - [Datron/jilebi](https://github.com/Datron/jilebi) - MCP runtime with javascript plugins
 - [Jagalite/superseedr](https://github.com/Jagalite/superseedr) - A BitTorrent Client in your Terminal
