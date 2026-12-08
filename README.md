@@ -2203,6 +2203,7 @@
 
 ## TypeScript 
 
+- [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) - Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.
 - [solidjs/reactivescript](https://github.com/solidjs/reactivescript) - Reactivity as a Language
 - [letta-ai/letta-code](https://github.com/letta-ai/letta-code) - Agents that self-improve with experience
 - [juspay/agent-distro](https://github.com/juspay/agent-distro) - Your team's coding agents, in one command (powered by Nix)
