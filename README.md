@@ -8,6 +8,7 @@
 - [Agda](#agda)
 - [Astro](#astro)
 - [AutoHotkey](#autohotkey)
+- [Blade](#blade)
 - [C](#c)
 - [C#](#c#)
 - [C++](#c++)
@@ -95,6 +96,10 @@
 ## AutoHotkey 
 
 - [lydell/spacefn-win](https://github.com/lydell/spacefn-win) - A Windows implementation of the SpaceFN keyboard layout.
+
+## Blade 
+
+- [grocy/grocy](https://github.com/grocy/grocy) - ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries & household management solution for your home
 
 ## C 
 
@@ -1056,7 +1061,6 @@
 - [github/awesome-copilot](https://github.com/github/awesome-copilot) - Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
 - [ganeshrvel/openmtp](https://github.com/ganeshrvel/openmtp) - OpenMTP  - Advanced Android File Transfer Application for macOS
 - [bigskysoftware/htmx-extensions](https://github.com/bigskysoftware/htmx-extensions) - 
-- [grocy/grocy](https://github.com/grocy/grocy) - ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries & household management solution for your home
 - [bigskysoftware/_hyperscript](https://github.com/bigskysoftware/_hyperscript) - a small scripting language for the web
 - [filllabs/dependi](https://github.com/filllabs/dependi) - Dependi (formerly crates)
 - [fiatjaf/nos2x](https://github.com/fiatjaf/nos2x) - nostr signer extension
@@ -1812,7 +1816,7 @@
 
 ## Rust 
 
-- [relatedb/relate](https://github.com/relatedb/relate) - An embedded local, agent-native graph database supporting Cypher 25 written in Rust. Memory or transactional filesystem.
+- [relatedb/relate](https://github.com/relatedb/relate) - An embedded local, agent-native graph database supporting Cypher 25 written in Rust. Memory or transactional filesystem. By Neo4j.
 - [manic-systems/tack](https://github.com/manic-systems/tack) - a full-featured nix pinning system
 - [numtide/iets](https://github.com/numtide/iets) - Fast Nix evaluator and remote-build client in Rust
 - [feldera/feldera](https://github.com/feldera/feldera) - The Feldera Incremental Computation Engine
