@@ -2149,6 +2149,7 @@
 
 ## others 
 
+- [ekala-project/ekabuild](https://github.com/ekala-project/ekabuild) - Modern nix build daemon written in rust
 - [lean-forward/logical_verification_2026](https://github.com/lean-forward/logical_verification_2026) - The Hitchhiker's Guide to Logical Verification (2026 edition) and associated materials
 - [solidjs/reactivescript](https://github.com/solidjs/reactivescript) - Reactivity as a Language
 - [tsrx-org/tsrx](https://github.com/tsrx-org/tsrx) - TSRX language, compilers, tooling, and editor integrations
@@ -3629,7 +3630,7 @@
 
 - [giscus/giscus](https://github.com/giscus/giscus) - A commenting system powered by GitHub Discussions. :octocat: :speech_balloon: :gem:
 - [ganeshrvel/openmtp](https://github.com/ganeshrvel/openmtp) - OpenMTP  - Advanced Android File Transfer Application for macOS
-- [reveddit/reveddit](https://github.com/reveddit/reveddit) - Review removed content on reddit. Uses the Pushshift API, built on code from removeddit.
+- [reveddit/reveddit](https://github.com/reveddit/reveddit) - Shows what was removed on Reddit. Needs the Reveddit Real-Time browser extension.
 
 ## reinforcement-learning 
 
