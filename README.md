@@ -1815,6 +1815,7 @@
 
 ## Rust 
 
+- [ekala-project/ekabuild](https://github.com/ekala-project/ekabuild) - Modern nix build daemon written in rust
 - [relatedb/relate](https://github.com/relatedb/relate) - An embedded local, agent-native graph database supporting Cypher 25 written in Rust. Memory or transactional filesystem. By Neo4j.
 - [manic-systems/tack](https://github.com/manic-systems/tack) - a full-featured nix pinning system
 - [numtide/iets](https://github.com/numtide/iets) - Fast Nix evaluator and remote-build client in Rust
@@ -2340,7 +2341,7 @@
 - [laobubu/HyperMD](https://github.com/laobubu/HyperMD) - A WYSIWYG Markdown Editor for browsers. Break the Wall between writing and previewing.
 - [scratchfoundation/scratch-blocks](https://github.com/scratchfoundation/scratch-blocks) - Scratch Blocks is a library for building creative computing interfaces.
 - [urbit/sigil-js](https://github.com/urbit/sigil-js) - ~4.2 billion default profile pics
-- [reveddit/reveddit](https://github.com/reveddit/reveddit) - Review removed content on reddit. Uses the Pushshift API, built on code from removeddit.
+- [reveddit/reveddit](https://github.com/reveddit/reveddit) - Shows what was removed on Reddit. Needs the Reveddit Real-Time browser extension.
 - [hasura/graphql-engine](https://github.com/hasura/graphql-engine) - Blazing fast, instant realtime GraphQL APIs on all your data with fine grained access control, also trigger webhooks on database events.
 - [thelounge/thelounge](https://github.com/thelounge/thelounge) - 💬  ‎ Modern, responsive, cross-platform, self-hosted web IRC client
 - [haskell/vscode-haskell](https://github.com/haskell/vscode-haskell) - VS Code extension for Haskell, powered by haskell-language-server
